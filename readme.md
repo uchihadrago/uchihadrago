@@ -1,11 +1,11 @@
 # 🌙 Uchiha Drago
 
-Learning Python • Exploring Linux • Editing anime
+Learning Python • Exploring Linux • Anime Fan
 
 ## ✦ Focus
 - Python basics  
-- Kubuntu / KDE Plasma  
-- Anime edits  
+- VS code 
+- Trying new **ANIME**  
 
 ## ✦ Tools
 - Python  
